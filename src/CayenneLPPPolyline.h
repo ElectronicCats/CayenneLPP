@@ -12,10 +12,7 @@
 
 #include <utility>
 #include <vector>
-// Non Arduino frameworks
-#ifndef ARDUINO
 #include <stdint.h>
-#endif
 
 struct DeltaCoord;
 
